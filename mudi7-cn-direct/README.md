@@ -1,5 +1,7 @@
 # Mudi 7 CN DIRECT ruleset
 
+> **Retired on 2026-12-24.** Automatic updates are switched off. The lists here stay at the 2026-12-17 version and are no longer maintained.
+
 This directory publishes GL.iNet VPN Policy compatible DIRECT exclusion lists for Mudi 7.
 
 ## Stable CN-only subscription
